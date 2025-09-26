@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Test EJS</title>
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+
+<%- include('../partials/header') %>
+<%- include('../partials/nav') %>
+
+<body>
+    <div id = "content"> 
+        <div class = "scrollable">  
+            <%- body %>
+        </div>
+    </div>    
+</body>
+
+
+<%- include('../partials/footer') %>
+</html>
