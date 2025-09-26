@@ -1,9 +1,7 @@
 <div id="container"> 
-    <div class="corps">
-        <p>
-            <% for (const joke of jokes) { %>
-                <p><%= joke.joke %></p>
-            <% } %>
-        </p>
-    </div>
+  <div class="corps">
+    <% for (const joke of jokes) { %>
+      <div class="joke"><%= joke.joke %></div>
+    <% } %>
+  </div>
 </div>

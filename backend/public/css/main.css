@@ -1,7 +1,34 @@
-/* Reset de base */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans&display=swap');
+
+/* Conteneur des blagues */
+#container {
+  display: flex;
+  justify-content: center;
+}
+
+.corps {
+  width: 70%;
+  margin-top: 1rem;
+}
+
+/* Carte blague */
+.joke {
+  background-color: #dcdcdc;
+  padding: 1rem;
+  margin: 1rem 0;
+  border-radius: 6px;
+  box-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+  font-size: 1rem;
+  font-style: italic bold;
+}
+
 html, body{
     margin: 0;
     height: 100%;
+    font-family: 'Open Sans', sans-serif;
+    background-color: white; /* gris-bleuté */
 }
 
 body{
@@ -14,7 +41,7 @@ header {
     display: flex;
     justify-content: flex-start;
     align-items: center;
-    background: #bbbbbb;
+    background: #aab5be;
     color: #fff;
     padding: 16px 32px;
     font-size: 2.2rem;
@@ -35,8 +62,8 @@ header p {
 }
 
 header button {
-    background: #989898;
-    color: #595959;
+    background: #93a4b2;
+    color: #616b74;
     border: none;
     border-radius: 6px;
     padding: 8px 18px;
@@ -63,8 +90,8 @@ nav {
     margin-top: 0px;
     padding: (32px 50px);
     margin-bottom: 0px;
-    color: #595959;
-    background-color: #989898;
+    color: #616b74;
+    background-color: #93a4b2;
     text-align: left;
 }
 
@@ -94,7 +121,7 @@ nav {
 
 footer {
     margin-top: auto;
-    background: #9e9e9e;
+    background: #aab5be;
     color: #fff;
     padding: 16px 32px;
     font-size: 1rem;
